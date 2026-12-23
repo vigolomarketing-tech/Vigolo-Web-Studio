@@ -4,90 +4,51 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Páginas web para negocios y emprendedores | Vigolo Web Studio</title>
-<meta name="description" content="Hacemos la página web de tu negocio: catálogo, pedidos por WhatsApp y un panel para que cambies precios y fotos vos mismo.">
+<meta name="description" content="Hacemos la página web de tu negocio, con pedidos por WhatsApp y precios y fotos que cambiás vos.">
 <link rel="canonical" href="https://vigolowebstudio.com/">
-<meta name="theme-color" content="#0a0c10">
+<meta name="theme-color" content="#0b1020">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://vigolowebstudio.com/">
 <meta property="og:site_name" content="Vigolo Web Studio">
-<meta property="og:title" content="Tu negocio, abierto las 24 horas | Vigolo Web Studio">
-<meta property="og:description" content="Páginas web para negocios y emprendedores. Mirá las que ya hicimos.">
+<meta property="og:title" content="Tu negocio, abierto las 24 horas">
+<meta property="og:description" content="Páginas web para negocios y emprendedores.">
 <meta property="og:image" content="https://vigolowebstudio.com/img/og.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="portada">
 <a class="skip" href="#trabajos">Ir a los trabajos</a>
 <header class="nav">
-  <a class="marca" href="#inicio" aria-label="Vigolo Web Studio, inicio">Vigolo<span>Web Studio</span></a>
-  <nav aria-label="Principal"><a href="#trabajos">Trabajos</a><a href="#panel">Tu panel</a><a href="#pasos">Cómo es</a></nav>
+  <a class="logo" href="#inicio" aria-label="Vigolo Web Studio, inicio"><img class="l-claro" src="img/logo-claro.svg" alt="" width="112" height="30"><img class="l-oscuro" src="img/logo-oscuro.svg" alt="" width="112" height="30"></a>
+  <a class="btn chico" data-wa href="#">Escribinos</a>
 </header>
-
 <main>
-<section id="inicio" class="historia" aria-label="Presentación">
+<section id="inicio" class="historia">
   <div class="pin">
     <canvas id="gl" aria-hidden="true"></canvas>
     <div class="intro" id="intro">
       <h1>Tu negocio, abierto las 24 horas</h1>
-      <p>Hacemos la página web de tu negocio.</p>
-      <div class="botones"><a class="btn azul" data-wa href="#">Quiero mi web</a><a class="btn linea" href="#trabajos">Ver trabajos</a></div>
+      <a class="btn blanco" data-wa href="#">Quiero mi página</a>
     </div>
-    <p class="cartel" id="cartel" aria-hidden="true"></p>
-    <div class="avance" aria-hidden="true"><i id="avance"></i></div>
+    <p class="cartel" id="cartel"></p>
   </div>
 </section>
-
-<section id="trabajos" class="claro">
-  <div class="cab"><h2>Clientes y proyectos nuestros</h2></div>
-  <div class="grilla grande" id="clientes"></div>
-  <div class="cab"><h2>Demos por rubro</h2><p>Webs completas que armamos como muestra. Tocá una y recorrela.</p></div>
-  <div class="filtros" id="filtros" role="group" aria-label="Filtrar por rubro"></div>
-  <div class="grilla" id="demos"></div>
-  <button class="btn oscuro mas" id="verMas" type="button">Ver todas</button>
+<section id="trabajos" class="trabajos">
+  <h2>Nuestro trabajo</h2>
+  <div class="pares" id="destacadas"></div>
+  <a class="btn borde" href="trabajos.html">Ver todos</a>
 </section>
-
-<section id="panel" class="panel">
-  <div class="cab"><h2>Los precios y las fotos los cambiás vos</h2><p>Probalo: tocá una foto o escribí otro precio.</p></div>
-  <div class="demo">
-    <form class="admin" id="admin" onsubmit="return false">
-      <p class="barra">Panel de tu negocio</p>
-      <fieldset><legend>Foto</legend><div class="fotos" id="fotos"></div></fieldset>
-      <label>Producto<input id="pNombre" maxlength="28" autocomplete="off"></label>
-      <label>Precio<input id="pPrecio" inputmode="numeric" maxlength="11" autocomplete="off"></label>
-    </form>
-    <div class="vista" aria-live="polite">
-      <p class="barra">tunegocio.com.ar</p>
-      <img id="vFoto" alt="" width="720" height="720"><strong id="vNombre"></strong><span id="vPrecio"></span><em>Pedir por WhatsApp</em>
-    </div>
-  </div>
-</section>
-
-<section id="pasos" class="pasos">
-  <ol>
-    <li><h3>Nos escribís</h3><p>Nos contás qué vendés y mandás tus fotos.</p></li>
-    <li><h3>La armamos</h3><p>La ves terminada antes de que salga online.</p></li>
-    <li><h3>La usás</h3><p>Te enseñamos a cambiar precios y fotos.</p></li>
-  </ol>
-  <div class="dudas">
-    <details><summary>¿Cuánto cuesta?</summary><p>Depende de lo que necesites. Contanos qué hacés y te pasamos un presupuesto claro, sin compromiso.</p></details>
-    <details><summary>¿Cuánto tarda?</summary><p>Una página simple puede estar en pocos días. Una más completa, entre 1 y 2 semanas.</p></details>
-    <details><summary>¿Qué necesito para empezar?</summary><p>Tu rubro, algunas fotos y tu WhatsApp. Si tenés logo, mejor. Si no, lo resolvemos.</p></details>
-    <details><summary>¿Se ve bien en el celular?</summary><p>Sí. Las pensamos primero para el celular, que es desde donde entra la mayoría.</p></details>
-  </div>
-</section>
-
 <section class="cierre">
-  <h2>Levantá la persiana</h2>
-  <a class="btn azul" data-wa href="#">Escribinos por WhatsApp</a>
-  <a class="mail" id="mail" href="#"></a>
+  <div>
+    <h2>¿Abrimos la tuya?</h2>
+    <a class="btn blanco" data-wa href="#">Escribinos por WhatsApp</a>
+  </div>
 </section>
 </main>
-<footer><span>© <span id="anio"></span> Vigolo Web Studio</span><span>Buenos Aires, Argentina</span></footer>
-
-<a class="wa" data-wa href="#" aria-label="Escribinos por WhatsApp"><svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.65.08-.3-.15-1.25-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.53.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.91-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.87 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.42-.08-.12-.28-.2-.57-.34M12.05 21.78h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88a9.82 9.82 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.88 9.88M20.46 3.49A11.8 11.8 0 0 0 12.05 0C5.5 0 .16 5.33.16 11.89c0 2.1.55 4.14 1.59 5.94L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.69 1.45c6.55 0 11.89-5.34 11.89-11.9a11.8 11.8 0 0 0-3.48-8.41"/></svg></a>
+<footer><img src="img/logo-completo-oscuro.svg" alt="Vigolo Web Studio" width="158" height="62" loading="lazy"><a id="mail" href="#"></a></footer>
 <script src="data.js"></script>
 <script src="app.js"></script>
 <script src="scene.js" defer></script>

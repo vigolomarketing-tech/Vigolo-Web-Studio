@@ -1,6 +1,6 @@
 /* ─────────────────────────────────────────────────────────────
    VIGOLO WEB STUDIO · todo lo editable está acá.
-   Para sumar un proyecto: guardá una foto cuadrada en img/p/ (webp, 720x720)
+   Para sumar un proyecto: guardá una captura de la web en img/w/ (webp, 1200x750)
    y agregá una línea en PROYECTOS:
      [archivo, 'Nombre', 'Rubro que se lee', categoría, tipo, link]
    categoría: comida | obra | muebles | moda | industria | salud | mas
@@ -84,7 +84,10 @@ const PROYECTOS = [
   ['hosteria', 'Los Coihues', 'Cabañas', 'mas', 'demo', GH + 'caba-as-hosteria/'],
   ['excursiones', 'Andes Outdoor', 'Turismo aventura', 'mas', 'demo', GH + 'excrusiones-turismo-aventura/'],
   ['inmobiliaria', 'Luma Raíces', 'Inmobiliaria', 'mas', 'demo', GH + 'demo-inmobiliaria-/'],
-  ['iphone', 'Vigolo Store', 'Venta de celulares', 'mas', 'demo', GH + 'demo-iphone/'],
 ];
 // Las que cuelgan dentro del local 3D, en orden de recorrido
-const VIDRIERA = ['pichona', 'leiva', 'm-case', 'tacos-ruth', 'prometeo', 'barbara', 'pyp', 'tres-panes', 'piletas-west', 'jardin-sur', 'prorack', 'antojos', 'industrial-cdm', 'lafe'];
+// (cada una necesita además su captura de celular en img/m/)
+const VIDRIERA = ['barbara', 'prometeo', 'tacos-ruth', 'leiva', 'laura-delicias', 'pyp', 'jardin-sur', 'tres-panes'];
+// Las que se ven en la portada
+const DESTACADAS = ['barbara', 'prometeo', 'tacos-ruth', 'leiva', 'm-case', 'pyp'];
+const FOTO = (carpeta, id) => `img/${carpeta}/${id}.webp`;
